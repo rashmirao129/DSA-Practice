@@ -1,5 +1,5 @@
 # DSA-Practice
-My programming practice and problem-solving journey using Java and Python.
+My programming practice and problem-solving journey using Java, Python, C++ and C.
 
 ## Coding Platforms
 
