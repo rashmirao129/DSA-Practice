@@ -1,20 +1,16 @@
 # DSA-Practice
-My programming practice and problem-solving journey using Java, Python, C++ and C.
+My programming practice and problem-solving journey using Java and Python.
 
 ## Coding Platforms
 
 - HackerRank
 - LeetCode
-- CodeSignal
 - GeeksforGeeks
-- W3Schools
 
 ## Programming Languages
 
 - Java
 - Python
-- C++
-- C
 
 ## Topics Covered
 
