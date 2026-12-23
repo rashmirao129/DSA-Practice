@@ -62,3 +62,10 @@ Hello, World!
 - Special variable `__name__`
 - Main module guard (`if __name__ == '__main__':`)
 - Python indentation
+
+## Key Takeaways
+
+- The `print()` function displays output on the screen.
+- Strings are enclosed in quotation marks.
+- Python does not require a separate input when the output is predefined.
+- The main execution guard controls when the program runs.
