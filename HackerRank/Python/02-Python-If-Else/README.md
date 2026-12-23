@@ -129,3 +129,10 @@ Weird
 - Boolean expressions
 - Python indentation
 - Main module guard (`if __name__ == '__main__':`)
+
+## Key Takeaways
+
+- The modulus operator (`%`) helps determine whether a number is odd or even.
+- Conditional statements (`if`, `elif`, and `else`) control program execution.
+- Chained comparisons make range checking easier.
+- Conditions are evaluated in order, and the first matching branch is executed.
