@@ -86,3 +86,12 @@ Harry
 - Conditional filtering
 - Alphabetical sorting
 - Iteration using `for` loops
+
+## Key Takeaways
+
+- Nested lists store related information together.
+- `append()` adds elements to a list.
+- `set()` removes duplicate grades.
+- `sorted()` arranges grades and names in order.
+- List comprehensions help filter records based on conditions.
+- Multiple students can share the second-lowest grade, so their names must be sorted alphabetically.
