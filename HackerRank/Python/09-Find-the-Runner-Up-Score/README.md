@@ -81,3 +81,11 @@ Therefore, the runner-up score is `5`.
 - Python lists
 - Removing duplicate elements
 - Finding the second-highest distinct value
+
+## Key Takeaways
+
+- A Python list stores multiple values in a single variable.
+- `set()` removes duplicate elements.
+- `sorted()` arranges values in ascending order by default.
+- Negative indexing accesses elements from the end of a list.
+- The index `[-2]` retrieves the second-highest value from an ascending sorted list.
